@@ -8,4 +8,5 @@ Menu:
 
 [2. Ontwerpen](https://github.com/Anna-Kyra/the-client-website/wiki/2.-Ontwerpen)
 
+[3. Bouwen](https://github.com/Anna-Kyra/the-client-website/wiki/3.-Bouwen)
 
