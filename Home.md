@@ -1,8 +1,8 @@
-Welkom bij de Handprint-Footprint Calculator wiki!
+# Welkom bij de Handprint-Footprint Calculator wiki!
 
-Website link: #
+### Website link: #
 
-Menu:
+## Menu:
 
 [1. Analyseren](https://github.com/Anna-Kyra/the-client-website/wiki/1.-Analyseren)
 
