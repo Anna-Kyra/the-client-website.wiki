@@ -10,3 +10,5 @@ Menu:
 
 [3. Bouwen](https://github.com/Anna-Kyra/the-client-website/wiki/3.-Bouwen)
 
+[4. Integreren](https://github.com/Anna-Kyra/the-client-website/wiki/4.-Integreren)
+
