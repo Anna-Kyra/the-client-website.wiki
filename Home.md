@@ -2,7 +2,7 @@
 
 ### Website link: #
 
-## Menu:
+## Inhouds opgave:
 
 [1. Analyseren](https://github.com/Anna-Kyra/the-client-website/wiki/1.-Analyseren)
 
