@@ -1,6 +1,8 @@
 # Welkom bij de Handprint-Footprint Calculator wiki!
 
-### Website link: #
+**Bedrijf:** [CrossmarX](https://www.crossmarx.nl) 
+
+**Website link:** #
 
 ## Inhouds opgave:
 
