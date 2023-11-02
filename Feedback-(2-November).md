@@ -6,6 +6,7 @@ Hiervoor had ik maar 1 week voorbereiding gehad door ziekte. De meeste werken in
 
 **XD link, presentatie:** [Ontwerp 1](https://xd.adobe.com/view/bd88c262-0397-4e34-a0f5-dd7473fb0602-e8db/)
 
+## Feedback van opdrachtgever
 **Algemene feedback:**
 * Wireflow maken
 * Beter 1 deel helemaal goed dan alles een beetje
