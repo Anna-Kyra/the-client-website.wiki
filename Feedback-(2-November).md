@@ -20,4 +20,7 @@ Hiervoor had ik maar 1 week voorbereiding gehad door ziekte. De meeste werken in
 * Bij de breakdown meer onderscheid maken aan de handprint en voetprint
 
 
+Een wirframe maken is erg belangrijk voor de volgende springreview
+
+
 
